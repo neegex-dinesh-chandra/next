@@ -14,6 +14,7 @@ export default function Home() {
           priority
         />
         This is my offline project
+		<h2>Need to update offline file and upload by git to vercel</h2>
 
            
       </main>
